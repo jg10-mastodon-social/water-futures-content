@@ -1,0 +1,15 @@
+@prefix schema: <https://schema.org/> .
+@prefix sfp: <https://water-futures/ns#> .
+@prefix ldp: <http://www.w3.org/ns/ldp#> .
+
+# The home page. Its HTML carries the prose; this document carries identity,
+# links and the fediverse binding, and is what another agent or app reads.
+<#it> a schema:WebPage ;
+    schema:name "water-futures" ;
+    schema:url <https://waterfutures-pod.netlify.app/> ;
+    schema:isPartOf <https://waterfutures-pod.netlify.app/> ;
+    sfp:actor <https://waterfutures-social.netlify.app/water-futures> ;
+    sfp:outbox <https://waterfutures-social.netlify.app/water-futures/outbox/> .
+
+<https://waterfutures-pod.netlify.app/> a ldp:BasicContainer ;
+    schema:name "water-futures" .

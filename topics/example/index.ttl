@@ -1,0 +1,9 @@
+@prefix schema: <https://schema.org/> .
+@prefix sfp: <https://water-futures/ns#> .
+
+<#it> a schema:Article ;
+    schema:name "Example topic" ;
+    schema:url <https://waterfutures-pod.netlify.app/topics/example/> ;
+    schema:isPartOf <https://waterfutures-pod.netlify.app/topics/> ;
+    sfp:actor <https://waterfutures-social.netlify.app/water-futures/example> ;
+    sfp:outbox <https://waterfutures-social.netlify.app/water-futures/example/outbox/> .
